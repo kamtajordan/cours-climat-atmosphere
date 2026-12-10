@@ -1,32 +1,57 @@
+# Table des matières du livre (https://jupyterbook.org/structure/toc.html)
 format: jb-book
 root: intro
 parts:
-parts:
-  - caption: Course 1: Atmospheric Thermodynamics
+  - caption: "1. Rayonnement et sensibilité climatique"
     chapters:
-      - file: markdown/content_radiation
+      - file: chapitres/content_radiation
         sections:
-          - file: notebooks/part1_tpa/radn_orbital
-  - caption: Course 2: Physics of the atmosphere
-    chapters:
-      - file: markdown/content_radiation
-      sections:
-          - file: notebooks/part2_poa/POC1-2_SB_Wien.ipynb
-          - file: notebooks/part1_tpa/radn_orbital
-          - file: notebooks/part1_tpa/radn_insolation
-          - file: notebooks/part1_tpa/radn_radeq
-          - file: notebooks/part1_tpa/radn_rce
-    - file: markdown/content_climate_sens
+          - file: notebooks/1-thermodynamique/radn_orbital
+          - file: notebooks/1-thermodynamique/radn_insolation
+          - file: notebooks/1-thermodynamique/radn_radeq
+          - file: notebooks/1-thermodynamique/radn_rce
+      - file: chapitres/content_climate_sens
         sections:
-          - file: notebooks/part1_tpa/clim_daisy_world
-          - file: notebooks/part1_tpa/clim_EBM_0D_ice_feedback
-          - file: notebooks/part1_tpa/clim_EBM_water_vapor
+          - file: notebooks/1-thermodynamique/clim_daisy_world
+          - file: notebooks/1-thermodynamique/clim_EBM_0D_ice_feedback
+          - file: notebooks/1-thermodynamique/clim_EBM_water_vapor
+      - file: chapitres/content_feedbacks
+        sections:
+          - file: notebooks/1-thermodynamique/clim_feedbacks
+          - file: notebooks/1-thermodynamique/clim_robust_changes
 
-  - caption: Climate Data Analysis
+  - caption: "2. Physique de l'atmosphère"
     chapters:
-      - file: markdown/content_clima_data
+      - file: notebooks/2-physique-atmosphere/POC1-2_SB_Wien
         sections:
-          - file: notebooks/part3_cda/CDA1_cdo_netcdf
-          - file: notebooks/part3_cda/CDA2_trends_timeseries
-          - file: notebooks/part3_cda/CDA3_breakpoint_analysis
+          - file: notebooks/2-physique-atmosphere/fonction_planck
+          - file: notebooks/2-physique-atmosphere/atmospheric_radiation_5_1_5_2-v5
+          - file: notebooks/2-physique-atmosphere/chapter5_radiation_v3
 
+  - caption: "3. Analyse de données climatiques"
+    chapters:
+      - file: chapitres/content_clima_data
+        sections:
+          - file: notebooks/3-analyse-donnees/CDA1_cdo_netcdf
+          - file: notebooks/3-analyse-donnees/CDA2_trends_timeseries
+          - file: notebooks/3-analyse-donnees/CDA3_breakpoint_analysis
+          - file: notebooks/3-analyse-donnees/CDA4_correlation_covariance
+          - file: notebooks/3-analyse-donnees/CDA5_FFT_analysis
+          - file: notebooks/3-analyse-donnees/CDA6_wavenumber_freq_analysis
+          - file: notebooks/3-analyse-donnees/CDA7_wavelet_analysis
+          - file: notebooks/3-analyse-donnees/CDA8_EOF_analysis
+          - file: notebooks/3-analyse-donnees/CDA9_linear_stability_analysis
+      - file: chapitres/content_modelling
+        sections:
+          - file: notebooks/3-analyse-donnees/mod_advection
+          - file: notebooks/3-analyse-donnees/mod_CMIP_IPCC_temperature_trends
+          - file: notebooks/3-analyse-donnees/mod_climate-system-models
+
+  - caption: "4. Divers"
+    chapters:
+      - file: chapitres/content_misc
+        sections:
+          - file: notebooks/4-divers/stochastic_model
+          - file: notebooks/4-divers/ensembles_forecasting_game
+          - file: notebooks/4-divers/NAM1
+          - file: notebooks/4-divers/VECTRI_overview

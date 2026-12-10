@@ -1,0 +1,15 @@
+# Livre généré par jupyter-book
+_build/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Fichiers temporaires
+*~
+*.tmp
+.DS_Store
